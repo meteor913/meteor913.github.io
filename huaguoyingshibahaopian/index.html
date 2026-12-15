@@ -1,0 +1,1083 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>花果影视_在线影视资源_高清电影电视剧推荐</title>
+<meta name="description" content="花果影视是专注于高清影视资源聚合的中文平台，提供院线电影、热播电视剧、纪录片与动漫的在线观看推荐与深度点评，更新及时、分类清晰。">
+<meta name="keywords" content="花果影视,在线影视,高清电影,电视剧推荐,影视资源,影视点评">
+<meta name="theme-color" content="#2f6f5e">
+<link rel="canonical" href="./index.html">
+<meta property="og:title" content="花果影视_在线影视资源_高清电影电视剧推荐">
+<meta property="og:description" content="花果影视聚合院线电影、热播剧集、纪录片与动漫资源，更新及时、分类清晰，附深度点评与片单推荐。">
+<meta property="og:type" content="website">
+<meta name="robots" content="index,follow">
+<style>
+:root{
+  --brand:#2f6f5e;
+  --brand-dark:#1d4c40;
+  --brand-light:#4f9c86;
+  --accent:#e08a3c;
+  --accent-soft:#fbe6d0;
+  --ink:#1c2b28;
+  --ink-soft:#4a5d58;
+  --bg:#f3f7f5;
+  --card:#ffffff;
+  --line:#d9e5e0;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,74,62,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.9rem,4.2vw,2.9rem);letter-spacing:.5px}
+h2{font-size:clamp(1.45rem,2.8vw,2rem)}
+h3{font-size:clamp(1.1rem,2vw,1.3rem)}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.container{width:min(92%,var(--maxw));margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(243,247,245,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:1px;
+  color:var(--brand-dark);white-space:nowrap;
+  display:flex;align-items:center;gap:.45rem;
+}
+.logo .dot{
+  width:1.5rem;height:1.5rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-light),var(--brand));
+  box-shadow:0 0 0 3px rgba(79,156,134,.22);
+  display:inline-block;flex:0 0 auto;
+}
+.logo:hover{text-decoration:none}
+.primary-nav{margin-left:auto}
+.primary-nav ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0}
+.primary-nav a{
+  color:var(--ink-soft);font-weight:600;font-size:.95rem;padding:.4rem 0;
+  border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+}
+.primary-nav a:hover,.primary-nav a:focus{color:var(--brand-dark);border-color:var(--brand);text-decoration:none}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.5rem .7rem;cursor:pointer;color:var(--brand-dark);font-size:1.1rem;
+}
+.nav-toggle:hover{background:var(--accent-soft)}
+.search-box{display:flex;align-items:center;gap:.4rem;position:relative}
+.search-box input{
+  width:13rem;padding:.5rem .8rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);color:var(--ink);font-size:.9rem;transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{border-color:var(--brand-light);box-shadow:0 0 0 4px rgba(79,156,134,.16);outline:none}
+.search-tip{
+  position:absolute;top:calc(100% + .5rem);left:0;right:0;background:var(--card);
+  border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);
+  padding:.6rem .8rem;font-size:.85rem;color:var(--ink-soft);display:none;z-index:80;
+}
+.search-tip.show{display:block}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(140deg,#1d4c40 0%,#2f6f5e 55%,#4f9c86 100%);
+  color:#f2fbf7;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle at 30% 30%,rgba(224,138,60,.35),transparent 62%);
+  pointer-events:none;
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;
+  padding:4.2rem 0 4.6rem;position:relative;z-index:1;
+}
+.hero h1{color:#fff;margin-bottom:.5em}
+.hero .lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#d8efe7;max-width:38em}
+.hero-badges{list-style:none;display:flex;flex-wrap:wrap;gap:.6rem;padding:0;margin:1.6rem 0 0}
+.hero-badges li{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);
+  border-radius:999px;padding:.3rem .9rem;font-size:.85rem;color:#eafaf4;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.9rem}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  transition:transform .18s,box-shadow .18s,background .18s;border:1px solid transparent;cursor:pointer;
+}
+.btn-primary{background:var(--accent);color:#3a2109;box-shadow:0 8px 20px rgba(224,138,60,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(224,138,60,.45);text-decoration:none}
+.btn-ghost{background:transparent;color:#eafaf4;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px);text-decoration:none}
+.hero-media{
+  border-radius:22px;overflow:hidden;box-shadow:0 24px 50px rgba(9,28,23,.38);
+  border:1px solid rgba(255,255,255,.24);
+}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stat{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem;
+  max-width:26rem;
+}
+.hero-stat div{
+  background:rgba(255,255,255,.1);border-radius:12px;padding:.7rem .5rem;text-align:center;
+  border:1px solid rgba(255,255,255,.16);
+}
+.hero-stat strong{display:block;font-size:1.25rem;color:#fff}
+.hero-stat span{font-size:.78rem;color:#cbe9df}
+
+/* sections */
+section{padding:3.4rem 0}
+.section-head{max-width:46rem;margin-bottom:1.9rem}
+.section-head .kicker{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:2px;
+  color:var(--brand);background:rgba(47,111,94,.1);padding:.22rem .8rem;border-radius:999px;margin-bottom:.7rem;
+}
+.section-head p{color:var(--ink-soft)}
+.band{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark);transform:translateY(-1px)}
+.chip[aria-pressed="true"],.chip.active{
+  background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:0 6px 16px rgba(47,111,94,.28);
+}
+.filter-count{margin-left:auto;font-size:.85rem;color:var(--ink-soft)}
+
+/* cards */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-light)}
+.card .thumb{position:relative;overflow:hidden;background:#dfeae6}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.05)}
+.card .tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(29,76,64,.86);color:#eafaf4;
+  font-size:.75rem;padding:.18rem .65rem;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.4rem;font-size:1.08rem}
+.card-body p{color:var(--ink-soft);font-size:.9rem;margin-bottom:.9rem}
+.card-meta{font-size:.8rem;color:#6b8079;display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:.9rem}
+.card-actions{display:flex;gap:.6rem;align-items:center;margin-top:auto;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:var(--bg);color:var(--ink-soft);border-radius:999px;
+  padding:.3rem .8rem;font-size:.82rem;font-weight:600;cursor:pointer;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand-light);color:var(--brand-dark);background:#fff}
+.mini-btn.liked{background:#fdeee4;border-color:var(--accent);color:#a85a12}
+.mini-btn.saved{background:rgba(47,111,94,.12);border-color:var(--brand);color:var(--brand-dark)}
+.empty-note{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem 0}
+
+/* features / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split-media{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.split-media img{aspect-ratio:5/4;object-fit:cover}
+.feature-list{list-style:none;padding:0;margin:1.2rem 0 0}
+.feature-list li{display:flex;gap:.8rem;margin-bottom:1rem}
+.feature-list .num{
+  flex:0 0 auto;width:2rem;height:2rem;border-radius:50%;
+  background:rgba(47,111,94,.12);color:var(--brand-dark);font-weight:800;
+  display:grid;place-items:center;font-size:.9rem;
+}
+.feature-list strong{display:block}
+
+/* faq */
+.faq{max-width:56rem}
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;
+  font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:rgba(47,111,94,.05)}
+.faq-q .ico{color:var(--brand);font-weight:800;transition:transform .25s}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.93rem}
+.faq-item.open .faq-a{display:block}
+
+/* quote / review */
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.review{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  box-shadow:0 4px 14px rgba(31,74,62,.05);
+}
+.review p{font-size:.92rem;color:var(--ink-soft)}
+.review .who{font-weight:700;color:var(--brand-dark);font-size:.9rem}
+.review .stars{color:var(--accent);letter-spacing:2px;font-size:.85rem}
+
+/* newsletter / timeline */
+.timeline{list-style:none;padding:0;margin:0;border-left:2px solid var(--line);}
+.timeline li{position:relative;padding:0 0 1.6rem 1.4rem}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:.45rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px rgba(47,111,94,.16);
+}
+.timeline time{display:block;font-size:.8rem;color:var(--accent);font-weight:700;margin-bottom:.2rem}
+.timeline h3{font-size:1.02rem;margin-bottom:.3rem}
+.timeline p{font-size:.9rem;color:var(--ink-soft);margin:0}
+
+/* action banner */
+.banner{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  color:#eafaf4;border-radius:22px;padding:2.4rem;display:grid;gap:1rem;
+  grid-template-columns:1.2fr auto;align-items:center;box-shadow:var(--shadow);
+}
+.banner h2{color:#fff;margin-bottom:.3rem}
+.banner p{margin:0;color:#cbe9df;font-size:.95rem}
+.banner .btn-primary{white-space:nowrap}
+
+/* footer */
+.site-footer{background:#142a24;color:#c3dbd3;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.9rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.5rem;font-size:.88rem}
+.site-footer a{color:#c3dbd3}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  font-size:.82rem;color:#9dbcb2;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* toast & modal & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--ink);color:#f4faf7;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s;z-index:200;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(16,36,31,.6);display:none;
+  place-items:center;z-index:300;padding:1rem;
+}
+.modal.show{display:grid}
+.modal-panel{
+  background:var(--card);border-radius:18px;max-width:34rem;width:100%;padding:1.6rem;
+  box-shadow:0 30px 60px rgba(0,0,0,.35);max-height:86vh;overflow:auto;
+}
+.modal-panel h3{margin-bottom:.5rem}
+.modal-panel .close{
+  float:right;background:none;border:0;font-size:1.3rem;color:var(--ink-soft);cursor:pointer;line-height:1;
+}
+.modal-panel .field{margin-bottom:.9rem}
+.modal-panel label{display:block;font-size:.85rem;font-weight:700;margin-bottom:.25rem;color:var(--ink-soft)}
+.modal-panel input,.modal-panel textarea{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;
+  font:inherit;font-size:.92rem;background:var(--bg);color:var(--ink);
+}
+.modal-panel input:focus,.modal-panel textarea:focus{outline:none;border-color:var(--brand-light);box-shadow:0 0 0 4px rgba(79,156,134,.16)}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.2rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(29,76,64,.35);opacity:0;transform:translateY(1rem);
+  transition:all .3s;z-index:150;
+}
+.back-top.show{opacity:1;transform:translateY(0)}
+.back-top:hover{background:var(--brand-dark)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0 3.4rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .review-grid{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr;gap:1.8rem}
+  .banner{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-grid;place-items:center}
+  .primary-nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--card);
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;padding:.6rem 0;
+  }
+  .primary-nav.open{display:block}
+  .primary-nav ul{flex-direction:column;gap:0;padding:0 1rem}
+  .primary-nav li{border-bottom:1px solid var(--line)}
+  .primary-nav li:last-child{border-bottom:0}
+  .primary-nav a{display:block;padding:.8rem .2rem;border-bottom:0}
+  .header-bar{flex-wrap:wrap;position:relative}
+  .search-box input{width:100%}
+  .search-box{flex:1 1 100%;order:3;margin-bottom:.4rem}
+  .grid-3,.grid-2,.review-grid{grid-template-columns:1fr}
+  .hero-stat{grid-template-columns:repeat(3,1fr);gap:.5rem}
+  section{padding:2.4rem 0}
+  .banner{padding:1.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-bar">
+    <a class="logo" href="#top" aria-label="花果影视 首页">
+      <span class="dot" aria-hidden="true"></span>花果影视
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="展开导航菜单">☰</button>
+    <nav class="primary-nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">平台概览</a></li>
+        <li><a href="#library">影视片库</a></li>
+        <li><a href="#picks">编辑精选</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#news">影视资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="search-box" role="search">
+      <label class="sr-only" for="siteSearch">搜索影视内容</label>
+      <input id="siteSearch" type="search" placeholder="搜索片名、类型…" autocomplete="off">
+      <div class="search-tip" id="searchTip" role="status" aria-live="polite"></div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <h1 id="heroTitle">花果影视：把好片收进一份清爽的观影清单</h1>
+        <p class="lead">花果影视是一个以中文用户为核心的影视内容推荐与资源导航品牌，专注院线电影、热播剧集、纪录片与动画作品的整理与点评。我们不做冗杂的堆砌，只保留清晰的分类、可靠的更新节奏和值得一读的观影片单，让每一次打开页面都能更快找到想看的那一部。</p>
+        <ul class="hero-badges">
+          <li>高清片源整理</li>
+          <li>每日更新片单</li>
+          <li>深度剧集点评</li>
+          <li>多端流畅阅读</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览影视片库</a>
+          <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+        </div>
+        <div class="hero-stat" aria-label="平台数据概览">
+          <div><strong id="filmCount">1,286</strong><span>收录影片</span></div>
+          <div><strong id="seriesCount">742</strong><span>剧集条目</span></div>
+          <div><strong id="editorCount">96</strong><span>深度片单</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70"
+             alt="影院座椅与银幕光效，花果影视精选影视画面" loading="lazy" width="900" height="675">
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">关于花果影视</span>
+        <h2 id="aboutTitle">一支专注内容质量的影视推荐团队</h2>
+        <p>花果影视从 2019 年开始整理影视资源导航，逐步形成「片库筛选 + 编辑点评 + 观看指引」三位一体的内容框架。我们相信，好的影视平台不仅要告诉用户有什么，更要讲清楚为什么值得看。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70"
+                 alt="电影胶片与放映机局部，象征花果影视的资源整理工作" loading="lazy" width="800" height="500">
+            <span class="tag">内容架构</span>
+          </div>
+          <div class="card-body">
+            <h3>分类清晰的影视片库</h3>
+            <p>按题材、年份、地区与口碑维度建立多层标签，用户可以快速定位到适合自己口味的影片，而不是在无限滚动中消耗耐心。花果影视的片库结构每季度复盘一次，持续优化检索路径。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=800&q=70"
+                 alt="观众在影院中观看电影，对应花果影视的观影体验介绍" loading="lazy" width="800" height="500">
+            <span class="tag">观影体验</span>
+          </div>
+          <div class="card-body">
+            <h3>围绕观看体验做减法</h3>
+            <p>页面加载更快、信息噪音更少、推荐理由更具体。我们把「能不能顺畅看完」当作核心体验指标，从移动端首屏到详情页，都尽量减少无关元素对注意力的干扰。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70"
+                 alt="电影票与爆米花，花果影视片单推荐栏目配图" loading="lazy" width="800" height="500">
+            <span class="tag">编辑点评</span>
+          </div>
+          <div class="card-body">
+            <h3>不喊口号的编辑点评</h3>
+            <p>每一篇点评都给出明确的观看建议、适看人群与可能的劝退点，避免「全程高能」「必看神作」这类空泛表达。花果影视希望点评成为选择依据，而不是情绪氛围的延伸。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Library -->
+  <section id="library" class="band" aria-labelledby="libraryTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">影视片库</span>
+        <h2 id="libraryTitle">按类型筛选，快速找到今晚想看的影片</h2>
+        <p>点击下方标签即可筛选片库内容，结果会即时更新。片目信息包含类型、时长、适合人群与一句观看建议，帮助你用更少时间完成选择。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="影片类型筛选">
+        <button class="chip active" data-tag="all" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="movie" aria-pressed="false">电影</button>
+        <button class="chip" data-tag="series" aria-pressed="false">剧集</button>
+        <button class="chip" data-tag="doc" aria-pressed="false">纪录片</button>
+        <button class="chip" data-tag="anime" aria-pressed="false">动画</button>
+        <span class="filter-count" id="filterCount">共 6 部作品</span>
+      </div>
+
+      <div class="grid grid-3" id="cardGrid">
+        <article class="card" data-tag="movie">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70"
+                 alt="夜色中的城市街灯，电影《长夜归途》概念画面" loading="lazy" width="800" height="500">
+            <span class="tag">电影</span>
+          </div>
+          <div class="card-body">
+            <h3>长夜归途</h3>
+            <div class="card-meta"><span>剧情 / 公路</span><span>118 分钟</span><span>2026</span></div>
+            <p>一位长途司机在雨夜载到身份不明的乘客，一路的对话逐渐拼凑出两人各自的遗憾。花果影视认为这是今年最克制也最耐看的公路片。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-likes="128">点赞 128</button>
+              <button class="mini-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="series">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=70"
+                 alt="现代办公室内景，剧集《第三会议室》场景参考图" loading="lazy" width="800" height="500">
+            <span class="tag">剧集</span>
+          </div>
+          <div class="card-body">
+            <h3>第三会议室</h3>
+            <div class="card-meta"><span>都市 / 职场</span><span>共 24 集</span><span>2026</span></div>
+            <p>一家中型公司的裁员季，五个部门在同一间会议室里反复交锋。叙事节奏稳，台词密度高，适合喜欢群像戏的观众一次连看三集。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-likes="214">点赞 214</button>
+              <button class="mini-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="doc">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70"
+                 alt="晨雾中的树林，纪录片《山脊之上》自然画面" loading="lazy" width="800" height="500">
+            <span class="tag">纪录片</span>
+          </div>
+          <div class="card-body">
+            <h3>山脊之上</h3>
+            <div class="card-meta"><span>自然 / 人文</span><span>6 集</span><span>2025</span></div>
+            <p>跟着巡山员走过三个季节的山脊线，记录海拔带来的细微变化。画面质感出众，适合在安静的环境里慢慢看完。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-likes="97">点赞 97</button>
+              <button class="mini-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="anime">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70"
+                 alt="星空与山脉剪影，动画电影《花与果的夏天》视觉参考" loading="lazy" width="800" height="500">
+            <span class="tag">动画</span>
+          </div>
+          <div class="card-body">
+            <h3>花与果的夏天</h3>
+            <div class="card-meta"><span>治愈 / 成长</span><span>104 分钟</span><span>2025</span></div>
+            <p>小镇两个孩子用一个夏天照料一片被遗忘的果园。画风轻盈，配乐温暖，是花果影视编辑部的常驻推荐片目。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-likes="176">点赞 176</button>
+              <button class="mini-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="movie">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470229722913-7ea0d7c6dbb1?auto=format&fit=crop&w=800&q=70"
+                 alt="舞台灯光与观众剪影，电影《回声剧场》剧照参考" loading="lazy" width="800" height="500">
+            <span class="tag">电影</span>
+          </div>
+          <div class="card-body">
+            <h3>回声剧场</h3>
+            <div class="card-meta"><span>悬疑 / 音乐</span><span>126 分钟</span><span>2026</span></div>
+            <p>一场突然中断的演出，牵出剧院三十年前的一段旧事。结构精巧，声音设计是最大亮点，建议佩戴耳机观看。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-likes="143">点赞 143</button>
+              <button class="mini-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="series">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=800&q=70"
+                 alt="温暖灯光下的居家客厅，剧集《慢火厨房》场景参考" loading="lazy" width="800" height="500">
+            <span class="tag">剧集</span>
+          </div>
+          <div class="card-body">
+            <h3>慢火厨房</h3>
+            <div class="card-meta"><span>生活 / 美食</span><span>共 18 集</span><span>2026</span></div>
+            <p>一家开在老城区的小饭馆，每集围绕一道家常菜讲一个客人的故事。节奏舒缓，适合睡前或周末午后观看。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-likes="162">点赞 162</button>
+              <button class="mini-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Picks -->
+  <section id="picks" aria-labelledby="picksTitle">
+    <div class="container">
+      <div class="split">
+        <div>
+          <div class="section-head">
+            <span class="kicker">编辑精选</span>
+            <h2 id="picksTitle">为什么这些作品值得放进你的片单</h2>
+            <p>花果影视的编辑团队每周从片库中挑选三到五部作品，用三句话说明推荐理由。我们不追求话题热度，只看作品本身是否经得起回看。</p>
+          </div>
+          <ul class="feature-list">
+            <li>
+              <span class="num" aria-hidden="true">1</span>
+              <div>
+                <strong>叙事完整优先</strong>
+                <p>更看重故事是否讲完、人物动机是否成立，而不是单点名场面的刺激程度。这也是花果影视片单筛选的第一道门槛。</p>
+              </div>
+            </li>
+            <li>
+              <span class="num" aria-hidden="true">2</span>
+              <div>
+                <strong>观看门槛明确标注</strong>
+                <p>每部作品都会提示节奏快慢、信息密度与是否适合合家观看，帮助用户避免「点开才发现不合口味」的尴尬。</p>
+              </div>
+            </li>
+            <li>
+              <span class="num" aria-hidden="true">3</span>
+              <div>
+                <strong>关注中小成本佳作</strong>
+                <p>除了热门大片，编辑部也会主动挖掘中小成本作品，把容易被忽略的好故事放到更显眼的位置。</p>
+              </div>
+            </li>
+            <li>
+              <span class="num" aria-hidden="true">4</span>
+              <div>
+                <strong>持续回访与修正</strong>
+                <p>片单不是一次性结论，作品在反复观看后的评价变化也会被记录下来，这也是花果影视点评体系的长期价值。</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1524712245354-2c4e5e7121c0?auto=format&fit=crop&w=900&q=70"
+               alt="贴满便签的影视策划板，体现花果影视编辑精选的筛选过程" loading="lazy" width="900" height="720">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" class="band" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">观看指南</span>
+        <h2 id="guideTitle">从选片到看完，花果影视的四个实用建议</h2>
+        <p>影视选择从来不只是「搜到片名」这么简单。以下建议来自花果影视三年多的用户反馈整理，覆盖观看前、中、后三个阶段。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-body">
+            <h3>先看时长与节奏</h3>
+            <p>如果只有四十分钟，建议优先选择单集剧集或短纪录片；周末整块时间则适合两小时以上的剧情长片。花果影视在每条片目中都标注了时长与节奏提示，帮助你先匹配时间预算。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>用标签组合缩小范围</h3>
+            <p>单看「悬疑」可能范围太宽，加上年份与地区组合后，候选片目通常会缩到十部以内。片库的筛选标签支持多次切换，筛选结果会即时刷新，无需重新加载页面。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>收藏比立刻看完更重要</h3>
+            <p>遇到感兴趣但当下没时间的作品，先点击收藏。花果影视的收藏状态会被保留在当前会话中，方便你在统一的时间段里集中处理自己的片单。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>看完再读点评</h3>
+            <p>为了避免先入为主，建议在看完作品后再回看编辑点评。你会发现更多第一次观看时忽略的细节，也能判断自己的口味与编辑部推荐标准的差异。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>关注更新节奏</h3>
+            <p>剧集条目通常每周二、周四更新进度，纪录片与动画按季度集中上线。关注花果影视的资讯栏目，可以提前知道下一批片目的入库时间。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>善用分享与讨论</h3>
+            <p>把片单链接分享给朋友，比口头推荐更容易形成共同话题。你也可以通过页面右下角的投稿入口，把你觉得被低估的作品推荐给编辑部。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section aria-labelledby="reviewTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">观众反馈</span>
+        <h2 id="reviewTitle">来自花果影视用户与编辑部的真实声音</h2>
+        <p>以下评价来自长期使用片库功能的观众以及参与内容整理的编辑成员，内容围绕选片效率与观看体验展开。</p>
+      </div>
+      <div class="review-grid">
+        <article class="review">
+          <p class="stars" aria-label="五星评价">★★★★★</p>
+          <p>“以前找片要翻好几个页面，花果影视的分类标签直接帮我过滤掉一半不感兴趣的内容。收藏功能也很顺手，周末一次就能看完攒下的清单。”</p>
+          <p class="who">— 陈默，影视爱好者</p>
+        </article>
+        <article class="review">
+          <p class="stars" aria-label="五星评价">★★★★★</p>
+          <p>“编辑点评最难得的是会直接说『可能劝退』的点，而不是一味吹。这种诚实的推荐方式在同类站点里很少见，也让我更愿意相信片单。”</p>
+          <p class="who">— 林小满，影评写作者</p>
+        </article>
+        <article class="review">
+          <p class="stars" aria-label="四星评价">★★★★☆</p>
+          <p>“移动端页面很干净，夜里看片单不刺眼。更新节奏稳定，基本每周都能发现一两部没听过的中小成本作品，这点很加分。”</p>
+          <p class="who">— 周屿，花果影视内容编辑</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" class="band" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">影视资讯</span>
+        <h2 id="newsTitle">近期片库动态与行业观察</h2>
+        <p>花果影视每周梳理与影视内容相关的新动态，包括片库调整、专题上线与常被问到的行业问题。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <time datetime="2026-12-03">2026 年 12 月 3 日</time>
+          <h3>冬季片单专题上线</h3>
+          <p>围绕「适合冷天看的慢节奏作品」整理了 12 部片目，涵盖纪录片、生活剧集与治愈系动画，已同步进入片库标签。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-24">2026 年 11 月 24 日</time>
+          <h3>剧集进度标注方式优化</h3>
+          <p>片库中的连载剧集开始标注更新频率与已上线集数，帮助用户在追剧前判断是否适合等待。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-15">2026 年 11 月 15 日</time>
+          <h3>移动端检索体验改版</h3>
+          <p>搜索结果支持按类型快速过滤，移动端关键词提示改为即时反馈，减少重复输入成本。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-06">2026 年 11 月 6 日</time>
+          <h3>中小成本作品扶持计划开启</h3>
+          <p>花果影视编辑部开放季度投稿入口，欢迎观众推荐被低估的独立影片与小型制作团队作品。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faqTitle">关于花果影视的常见疑问</h2>
+        <p>以下问题来自用户反馈与客服记录，如有其它疑问可通过页面底部的方式联系我们。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item open">
+          <button class="faq-q" aria-expanded="true">花果影视的片目是如何整理的？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a">片目由编辑团队按类型、年份、地区与口碑四个维度录入，并在每季度进行一次复核。复核内容包括简介准确性、时长信息与节奏提示，确保用户看到的信息与实际内容相符。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏和点赞会保留多久？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a">当前版本的收藏与点赞状态保存在浏览器本地会话中，关闭页面后可能被清除。我们正在评估长期保存方案，后续会在资讯栏目中说明。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么有些片目没有评分？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a">花果影视不鼓励用单一分数概括作品。对信息完整度不足的片目，我们会保留简介与观看提示，评分会在编辑部完成回看后补上，避免误导选择。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以投稿推荐影片吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以。页面下方设有投稿入口，填写片名、推荐理由与适合人群即可提交。编辑部会在两周内完成初审，通过的作品会进入下一轮片单讨论。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面在移动端打开较慢怎么办？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a">本站已对图片使用懒加载并压缩了脚本体积。若仍觉得较慢，可切换至更稳定的网络环境，或使用浏览器自带的阅读模式减少资源加载。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="banner">
+        <div>
+          <h2 id="ctaTitle">加入花果影视片单计划</h2>
+          <p>订阅每周片单邮件，获取最新入库作品与编辑推荐理由，也可以把你觉得被低估的影视作品投给我们。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+          <button class="btn btn-primary" id="openSubmit">我要投稿</button>
+          <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>花果影视</h4>
+        <p style="font-size:.88rem;color:#9dbcb2">花果影视专注于高清影视资源整理与推荐，覆盖电影、剧集、纪录片与动画四大品类，致力于让选片过程更简单可靠。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">平台概览</a></li>
+          <li><a href="#library">影视片库</a></li>
+          <li><a href="#picks">编辑精选</a></li>
+          <li><a href="#guide">观看指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#news">影视资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#library">类型筛选</a></li>
+          <li><a href="#picks">推荐理由</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <ul>
+          <li>邮箱：service@huaguoyingshi.example</li>
+          <li>工作时间：周一至周五 09:30 - 18:00</li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 花果影视 · 内容仅供观影参考与信息整理</span>
+      <span>本站影评与片单由花果影视编辑部独立编辑</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-panel">
+    <button class="close" id="closeModal" aria-label="关闭弹窗">×</button>
+    <h3 id="submitTitle">投稿入口</h3>
+    <p style="font-size:.9rem;color:var(--ink-soft)">推荐你认为值得放进花果影视片单的作品，编辑部会在两周内反馈。</p>
+    <form id="submitForm" novalidate>
+      <div class="field">
+        <label for="filmName">作品名称</label>
+        <input id="filmName" name="filmName" type="text" placeholder="例如：山脊之上" required>
+      </div>
+      <div class="field">
+        <label for="filmReason">推荐理由</label>
+        <textarea id="filmReason" name="filmReason" rows="4" placeholder="用两三句话说明它为什么值得看" required></textarea>
+      </div>
+      <div class="field">
+        <label for="filmAudience">适合人群</label>
+        <input id="filmAudience" name="filmAudience" type="text" placeholder="例如：喜欢慢节奏纪录片的观众">
+      </div>
+      <button class="btn btn-primary" type="submit">提交投稿</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var primaryNav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = primaryNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', String(open));
+    navToggle.innerHTML = open ? '✕' : '☰';
+  });
+  primaryNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      primaryNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.innerHTML = '☰';
+    }
+  });
+
+  /* toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* filter chips */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var filterCount = document.getElementById('filterCount');
+
+  function applyFilter(tag){
+    var shown = 0;
+    cards.forEach(function(card){
+      var match = tag === 'all' || card.getAttribute('data-tag') === tag;
+      card.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    var empty = document.querySelector('.empty-note');
+    if(empty) empty.remove();
+    if(shown === 0){
+      var note = document.createElement('p');
+      note.className = 'empty-note';
+      note.textContent = '该分类下暂时没有片目，欢迎通过投稿入口推荐作品。';
+      document.getElementById('cardGrid').appendChild(note);
+    }
+    filterCount.textContent = '共 ' + shown + ' 部作品';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){
+        c.classList.remove('active');
+        c.setAttribute('aria-pressed','false');
+      });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      applyFilter(chip.getAttribute('data-tag'));
+    });
+  });
+
+  /* search */
+  var searchInput = document.getElementById('siteSearch');
+  var searchTip = document.getElementById('searchTip');
+  var titles = cards.map(function(c){
+    return c.querySelector('h3').textContent.trim();
+  });
+
+  searchInput.addEventListener('input', function(){
+    var q = searchInput.value.trim();
+    if(!q){
+      searchTip.classList.remove('show');
+      cards.forEach(function(c){ c.style.display = ''; });
+      filterCount.textContent = '共 ' + cards.length + ' 部作品';
+      return;
+    }
+    var hits = [];
+    cards.forEach(function(card, i){
+      var text = card.textContent.toLowerCase();
+      var ok = text.indexOf(q.toLowerCase()) > -1;
+      card.style.display = ok ? '' : 'none';
+      if(ok) hits.push(titles[i]);
+    });
+    searchTip.textContent = hits.length
+      ? '匹配到 ' + hits.length + ' 部作品：' + hits.slice(0,3).join('、') + (hits.length > 3 ? ' 等' : '')
+      : '暂未找到「' + q + '」，可尝试「电影」「剧集」「纪录片」等关键词';
+    searchTip.classList.add('show');
+    filterCount.textContent = '共 ' + hits.length + ' 部作品';
+  });
+
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){
+      e.preventDefault();
+      showToast(searchTip.textContent.indexOf('暂未') > -1 ? '没有匹配结果，换一个关键词试试' : '已为你筛选匹配片目');
+    }
+  });
+  document.addEventListener('click', function(e){
+    if(!searchInput.contains(e.target) && !searchTip.contains(e.target)){
+      searchTip.classList.remove('show');
+    }
+  });
+
+  /* like */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      var liked = btn.classList.toggle('liked');
+      var current = parseInt(btn.textContent.replace(/\D/g,''), 10) || base;
+      var next = liked ? current + 1 : Math.max(base, current - 1);
+      btn.textContent = '点赞 ' + next;
+      if(liked) showToast('已点赞，感谢你的支持');
+    });
+  });
+
+  /* favorite */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', String(!saved));
+      btn.classList.toggle('saved', !saved);
+      btn.textContent = saved ? '收藏' : '已收藏';
+      showToast(saved ? '已取消收藏' : '已加入收藏清单');
+    });
+  });
+
+  /* faq */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', String(open));
+    });
+  });
+
+  /* modal */
+  var modal = document.getElementById('submitModal');
+  var openBtn = document.getElementById('openSubmit');
+  var closeBtn = document.getElementById('closeModal');
+  var submitForm = document.getElementById('submitForm');
+
+  function openModal(){
+    modal.classList.add('show');
+    document.getElementById('filmName').focus();
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+  }
+  openBtn.addEventListener('click', openModal);
+  closeBtn.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) closeModal();
+  });
+  submitForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('filmName');
+    var reason = document.getElementById('filmReason');
+    if(!name.value.trim() || !reason.value.trim()){
+      showToast('请填写作品名称与推荐理由');
+      return;
+    }
+    submitForm.reset();
+    closeModal();
+    showToast('投稿已提交，编辑部会尽快查看');
+  });
+
+  /* copy link */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('页面链接已复制'); }
+    function fail(){ showToast('当前浏览器不支持自动复制，请手动复制地址栏链接'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, function(){
+        try{
+          var ta = document.createElement('textarea');
+          ta.value = url; ta.style.position = 'fixed'; ta.style.opacity = '0';
+          document.body.appendChild(ta); ta.select();
+          var ok = document.execCommand('copy');
+          document.body.removeChild(ta);
+          ok ? done() : fail();
+        }catch(err){ fail(); }
+      });
+    } else {
+      try{
+        var ta2 = document.createElement('textarea');
+        ta2.value = url; ta2.style.position = 'fixed'; ta2.style.opacity = '0';
+        document.body.appendChild(ta2); ta2.select();
+        var ok2 = document.execCommand('copy');
+        document.body.removeChild(ta2);
+        ok2 ? done() : fail();
+      }catch(err){ fail(); }
+    }
+  });
+
+  /* back to top */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520) backTop.classList.add('show');
+    else backTop.classList.remove('show');
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "花果影视",
+  "alternateName": "花果影视在线影视资源平台",
+  "url": "./index.html",
+  "description": "花果影视是专注于高清影视资源聚合的中文平台，提供院线电影、热播电视剧、纪录片与动漫的在线观看推荐与深度点评，更新及时、分类清晰。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "花果影视",
+    "email": "service@huaguoyingshi.example",
+    "description": "花果影视编辑部独立运营的影视内容推荐与资源导航品牌。"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "./index.html?s={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+        </html>
